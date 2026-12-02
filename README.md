@@ -21,10 +21,10 @@ Graded locally on the published dev window with the kit's own grader (`grade-loc
 
 | | |
 | --- | --- |
-| Net PnL | **+$15.86** |
+| Net PnL | **+$15.67** |
 | Trades | 40 |
-| Max drawdown | 1.47% |
-| Fees | $4.94 |
+| Max drawdown | 1.51% |
+| Fees | $4.93 |
 
 For comparison on the same window: buy-and-hold +$1.96, momentum −$36.40, ema-cross −$64.77, rsi-bollinger −$31.87, adx-momentum −$54.51, hold-cash $0.00. Two local runs produce byte-identical action logs (deterministic).
 
